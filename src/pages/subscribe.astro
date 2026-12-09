@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import FormScript from '../components/FormScript.astro';
+---
+<Base title="Subscribe" description="Get new construction noise guides and articles sent straight to your inbox." path="/subscribe">
+  <PageHead eyebrow="Email updates" title="Get new guides in your inbox" lede="Practical, independent articles on construction noise: what's allowed, how to complain effectively, and what actually works on site. Usually up to three a week. Unsubscribe any time." />
+  <div class="wrap block">
+    <div class="read">
+      <form class="form" data-form="subscribe" data-ok="Thank you, you're subscribed. New articles will arrive in your inbox, and every email has an unsubscribe link.">
+        <div class="grid g2" style="gap:0 16px">
+          <div class="field"><label for="name">First name (optional)</label><input id="name" name="name" type="text" autocomplete="given-name" /></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required autocomplete="email" /></div>
+        </div>
+        <div class="field">
+          <label for="who">I am a</label>
+          <select id="who" name="who">
+            <option value="resident">Resident</option>
+            <option value="contractor">Contractor</option>
+            <option value="consultant">Consultant or council officer</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="field"><label><input type="checkbox" name="consent" value="yes" required /> I agree to receive emails from the Construction Noise Guide (caleb@construction-noise.co.uk). I can unsubscribe at any time.</label></div>
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+        <button class="btn" type="submit">Subscribe</button>
+        <div class="form-msg" role="status"></div>
+      </form>
+      <p style="margin-top:20px">We only use your email to send you these articles. We never share or sell it.</p>
+    </div>
+  </div>
+  <FormScript />
+</Base>
