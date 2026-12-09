@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import { COUNCILS } from '../../data/councils';
+
+export function getStaticPaths() {
+  return COUNCILS.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const checked = new Date(c.checked).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base title={`Construction noise complaints in ${c.city}`} description={`How to report building site and construction noise to ${c.council}: who to contact, out-of-hours options, permitted working hours and what evidence to keep.`} path={`/council-noise/${c.slug}`}>
+  <PageHead eyebrow={`Find your council / ${c.city}`} title={`Construction noise complaints in ${c.city}`} lede={`Construction noise in ${c.city} is handled by ${c.council}'s environmental health or noise team. Here's how to report it so something actually happens.`} />
+  <div class="wrap block">
+    <div class="read prose">
+      <h2>Who to contact</h2>
+      <p>Report the noise to {c.council}: <a href={c.reportUrl} rel="noopener" target="_blank">{c.reportLabel}</a>.</p>
+      {c.outOfHours && <p>{c.outOfHours}</p>}
+
+      {c.hours && (<><h2>Usual working hours in {c.city}</h2><p>{c.hours}</p></>)}
+      {!c.hours && (<><h2>Usual working hours</h2><p>Most UK councils expect noisy construction work between 8am and 6pm on weekdays and 8am to 1pm on Saturdays, with none on Sundays or bank holidays. Check {c.council}'s website or the site's planning conditions for the exact hours that apply.</p></>)}
+
+      <h2>What {c.council} asks for</h2>
+      <ul>{c.notes.map((n) => <li>{n}</li>)}</ul>
+
+      <h2>Before you report: keep a noise diary</h2>
+      <p>Councils act on evidence. Write down the date, the start and end time, what the work was (piling, breaking, generators) and how it affected you. Short phone videos help. See <a href="/articles/how-to-record-construction-noise-evidence">how to record construction noise evidence</a>.</p>
+
+      <h2>Talk to the site first</h2>
+      <p>Most sites display a contact number on the hoarding. A call to the site manager often fixes problems fastest, and the council will usually ask whether you've tried.</p>
+
+      <h2>If the noise carries on</h2>
+      <p>The council can investigate whether the noise is a statutory nuisance, and can serve a notice under Section 60 of the Control of Pollution Act 1974 limiting hours, methods or noise levels. Our <a href="/ComplaintGuide">step-by-step complaint guide</a> walks you through each stage.</p>
+
+      <p class="disclosure">Details checked on {c.council}'s website on {checked}. Council arrangements change, so always check the link above. <a href="/council-noise">Find another council</a>.</p>
+    </div>
+  </div>
+</Base>

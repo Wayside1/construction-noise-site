@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import { COUNCILS } from '../../data/councils';
+const list = [...COUNCILS].sort((a, b) => a.city.localeCompare(b.city));
+---
+<Base title="Find your council: construction noise complaints by city" description="How to report construction and building site noise to your local council in Manchester, Birmingham, Leeds and other UK cities." path="/council-noise">
+  <PageHead eyebrow="Find your council" title="Report construction noise to your council" lede="Your district or city council deals with construction noise, not the county council. Pick your city to see how to report it, the usual working hours and what to include." />
+  <div class="wrap block">
+    <div class="read">
+      <ul>
+        {list.map((c) => <li><a href={`/council-noise/${c.slug}`}>Construction noise complaints in {c.city}</a> ({c.council})</li>)}
+      </ul>
+      <p>More cities are being added. If yours isn't listed yet, follow the <a href="/ComplaintGuide">step-by-step complaint guide</a>, which works for any UK council.</p>
+    </div>
+  </div>
+</Base>
