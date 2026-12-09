@@ -22,6 +22,7 @@ export const COUNCILS: Council[] = [
     reportUrl: 'https://www.manchester.gov.uk/info/100006/environmental_problems/2956/tackle_a_noise_problem/9',
     reportLabel: 'Manchester City Council: noise from building sites',
     outOfHours: 'At weekends, or at night between 6pm and 9am, Manchester City Council takes noise reports by phone on 0161 234 5004.',
+    hours: 'Manchester City Council says noisy building work should normally only take place between 7.30am and 6pm, Monday to Friday, and 8.30am to 2pm on Saturdays. No noisy work should be done on Sundays or bank holidays.',
     notes: [
       'Manchester City Council asks building contractors to tell local residents about the work, give them contact details and apply for prior consent under Section 61 before work starts.',
       'If a contractor has not done this, mention it when you report the noise.',
