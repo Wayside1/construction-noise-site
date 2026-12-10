@@ -1,5 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
+import { publishedArticles, learningArticles, optionPages } from '../data/content';
+import { COUNCILS } from '../data/councils';
+// Every real page path, so cut-off or mangled links (e.g. from email clients) can be sent to the right page
+const paths = [
+  ...(await publishedArticles()).map((a) => `/articles/${a.id}`),
+  ...(await learningArticles()).map((a) => `/learning-centre/${a.id}`),
+  ...(await optionPages()).map((o) => `/options/${o.id}`),
+  ...COUNCILS.map((c) => `/council-noise/${c.slug}`),
+];
 ---
 <Base title="Page not found" description="The page you were looking for could not be found." noindex>
   <div class="wrap" style="padding:80px 22px;text-align:center">
@@ -7,4 +16,12 @@ import Base from '../layouts/Base.astro';
     <p class="lede" style="margin:0 auto 24px">That page has moved or no longer exists.</p>
     <a class="btn" href="/">Go to the home page</a> &nbsp; <a class="btn ghost" href="/LearningCentre">Browse the Learning Centre</a>
   </div>
+  <script is:inline define:vars={{ paths }}>
+    (function () {
+      var p = decodeURIComponent(location.pathname).replace(/[&?#].*$/, '').replace(/[\s\-/.,)]+$/, '');
+      if (p.length < 12) return;
+      var hits = paths.filter(function (x) { return x === p || x.indexOf(p) === 0 || p.indexOf(x) === 0; });
+      if (hits.length === 1 && hits[0] !== location.pathname) location.replace(hits[0]);
+    })();
+  </script>
 </Base>

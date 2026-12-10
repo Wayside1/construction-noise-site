@@ -6,7 +6,7 @@ import { IMAGES } from '../data/site';
 
 const machines = [
   { n: 'Jackhammer / breaker', c: 'Demolition', db: '95–110 dB', notes: 'One of the loudest tools on site. A shroud fitted round the breaker is the most practical fix: in a Hushtec test a rock breaker measured 92.4 dB unshrouded and 77.4 dB shrouded.' },
-  { n: 'Pile driver (impact)', c: 'Foundations', db: '95–115 dB', notes: 'Extremely loud and low-frequency, and one of the most complained-about activities. CFA or rotary bored piling is significantly quieter. Where driven piling is used, a shroud round the hammer cuts around 7 dB, and a freestanding enclosure round the active pile 15–21 dB.' },
+  { n: 'Pile driver (impact)', c: 'Foundations', db: '95–115 dB', notes: 'Extremely loud and low-frequency, and one of the most complained-about activities. CFA or rotary bored piling is significantly quieter. Where driven piling is used, a shroud round the hammer cuts around 7 dB, and a freestanding enclosure round the active pile can do more locally.' },
   { n: 'Angle grinder', c: 'Cutting', db: '90–100 dB', notes: 'Very high, high-pitched noise. Best done inside a screened cutting station away from the boundary.' },
   { n: 'Circular / table saw', c: 'Cutting', db: '85–100 dB', notes: 'Intermittent high peaks. Enclosing the saw bench or using a low-noise blade reduces it.' },
   { n: 'Excavator / digger', c: 'Earthworks', db: '80–95 dB', notes: 'Modern excavators are quieter than older models, but tracking and bucket impacts still carry. Rubber pads and careful operation help.' },
@@ -52,8 +52,8 @@ const cats = ['All', ...Array.from(new Set(machines.map((m) => m.c)))];
         <thead><tr><th>Option for driven piling</th><th>Reduction</th><th>As piling moves</th></tr></thead>
         <tbody>
           <tr><td><strong>Perimeter barrier (up to 8 m)</strong></td><td>Depends on height and position; Rw 32 dB, αw 1.0 panels</td><td>Stays at the site boundary</td></tr>
-          <tr><td><strong>Freestanding shroud</strong></td><td>15–21 dB</td><td>A few hours to move to the next pile</td></tr>
-          <tr><td><strong>Rig-mounted shroud</strong></td><td>7.2 dB lower at 5 m</td><td>Travels with the rig</td></tr>
+          <tr><td><strong>Freestanding shroud</strong></td><td>Larger locally, varies by site</td><td>A few hours to move to the next pile</td></tr>
+          <tr><td><strong>Rig-mounted shroud</strong></td><td>About 7 dB</td><td>Travels with the rig</td></tr>
         </tbody>
       </table>
     </div>

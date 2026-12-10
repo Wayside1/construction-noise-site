@@ -47,6 +47,8 @@ const options = defineCollection({
     card_text: z.string(),
     meta_title: z.string(),
     meta_description: z.string(),
+    published_date: z.coerce.date().optional(),
+    updated_date: z.coerce.date().optional(),
     summary: z.string(),
     hero_image_url: z.string().optional(),
     hero_image_alt: z.string().optional(),

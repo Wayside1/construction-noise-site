@@ -12,9 +12,12 @@ const d = o.data;
 const { Content } = await render(o);
 const others = all.filter((x: any) => x.id !== o.id);
 const path = `/options/${o.id}`;
+const fmt = (x: Date) => x.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const jsonld: any[] = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary,
-    author: { '@type': 'Person', name: 'Caleb Shaw', url: `${SITE.url}/about#author` },
+    author: { '@type': 'Person', name: 'Caleb Shaw', jobTitle: 'Sales Manager', url: `${SITE.url}/about#author`, worksFor: { '@type': 'Organization', name: 'Hushtec Ltd', url: SITE.hushtecUrl } },
+    ...(d.published_date ? { datePublished: d.published_date.toISOString().slice(0, 10) } : {}),
+    ...(d.updated_date || d.published_date ? { dateModified: (d.updated_date || d.published_date).toISOString().slice(0, 10) } : {}),
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
     mainEntityOfPage: SITE.url + path, ...(d.hero_image_url ? { image: new URL(d.hero_image_url, SITE.url).href } : {}) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -30,6 +33,10 @@ if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <div class="crumbs"><a href="/">Home</a> / <a href="/options">Noise control options</a></div>
       <div class="eyebrow">Noise control options</div>
       <h1>{d.title}</h1>
+      <div class="byline">
+        <span>By <a href="/about#author">Caleb Shaw, Hushtec Ltd</a></span>
+        {(d.updated_date || d.published_date) && <span>Updated <time datetime={(d.updated_date || d.published_date).toISOString().slice(0, 10)}>{fmt(d.updated_date || d.published_date)}</time></span>}
+      </div>
       <div class="answer"><strong>In brief</strong>{d.summary}</div>
       {d.hero_image_url && (
         <figure class="fig" style="margin:26px 0">

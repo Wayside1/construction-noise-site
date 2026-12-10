@@ -5,6 +5,8 @@ order: 6
 card_text: "Ports, quays, bridges and offshore piling: bubble curtains for underwater noise, and tall acoustic walls and rig shrouds for airborne noise reaching birds on the foreshore and nearby homes."
 meta_title: "Marine Acoustic Barriers & Bubble Curtains for Waterside Works"
 meta_description: "Marine construction makes two kinds of noise. Bubble curtains cut underwater piling noise; tall acoustic walls screen birds and homes from airborne noise."
+published_date: 2026-11-15
+updated_date: 2026-11-20
 summary: "Construction on or next to water makes two different kinds of noise, and they need different fixes. Underwater noise from piling and dredging, which marine licences mostly regulate to protect fish and marine mammals, is reduced with bubble curtains and similar systems; an acoustic wall does nothing for it. Airborne noise reaching birds on the foreshore, seals and nearby homes is reduced with tall acoustic walls such as Hushtec's RapidWall, available up to 8 m high, and with shrouds on the noisiest plant."
 hero_image_url: "https://www.hushtecsolutions.com/wp-content/uploads/2024/12/620copy1-scaled-1.jpg"
 hero_image_alt: "Underwater view of a bubble curtain rising from a perforated hose on the seabed"

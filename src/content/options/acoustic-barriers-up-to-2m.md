@@ -5,6 +5,8 @@ order: 1
 card_text: "Acoustic panels that clip onto temporary fencing, hoarding or scaffold. The everyday answer for perimeter screening and ground-level plant."
 meta_title: "Acoustic Barriers up to 2 m: Fence-Mounted Noise Panels"
 meta_description: "How 2 m fence-mounted acoustic barriers work, how much noise they really cut, what Rw and αw to look for, and when you need something taller."
+published_date: 2026-11-14
+updated_date: 2026-11-20
 summary: "A 2 metre acoustic barrier is a set of heavy, absorbent panels fixed to temporary fencing, hoarding or scaffold. Fitted with no gaps, close to the noise and high enough to hide the plant, it typically takes about 10 dB off at ground-floor level. It does far less for upstairs windows or tall plant, which need a taller wall or a shroud on the machine."
 hero_image_url: "/images/barrier-roadside.webp"
 hero_image_alt: "Long run of temporary acoustic barrier panels on site fencing beside a road, with an operative checking a panel joint"

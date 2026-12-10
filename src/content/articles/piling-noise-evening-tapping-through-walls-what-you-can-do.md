@@ -142,7 +142,7 @@ Is a barrier the answer in a case like York? Probably not, because internal pili
 
 ## Where does Hushtec fit in?
 
-For outdoor piling, Hushtec makes freestanding shrouds that sit around the active pile (15 to 21 dB reduction, a few hours to move between piles) and rig-mounted shrouds for compatible Junttan rigs (7.2 dB reduction at 5 m). Its RapidWall is a freestanding perimeter acoustic wall up to 8 m high, using Premium panels rated Rw 32 dB with αw 1.0, needing no excavation or ground anchors.
+For outdoor piling, Hushtec makes freestanding shrouds that sit around the active pile (a few hours to move between piles) and rig-mounted shrouds for compatible Junttan rigs (about 7 dB reduction). Its RapidWall is a freestanding perimeter acoustic wall up to 8 m high, using Premium panels rated Rw 32 dB with αw 1.0, needing no excavation or ground anchors.
 
 **Rw is a laboratory rating of how much sound a panel blocks. αw is a rating of how much sound a surface absorbs, where 1.0 is the maximum.** A lab Rw figure is not the reduction you'll get on site, because sound bends over the top and around the ends of a barrier. None of these products reduces vibration travelling through the ground.
 

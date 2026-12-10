@@ -5,6 +5,8 @@ order: 4
 card_text: "Acoustic covers fitted round a hydraulic breaker, so the noise is cut at the machine instead of at the site boundary."
 meta_title: "Rock Breaker Shrouds: Cutting Breaker Noise at Source"
 meta_description: "How acoustic shrouds for hydraulic breakers work, the measured noise reduction, what they can't do, and what to check before fitting one."
+published_date: 2026-11-14
+updated_date: 2026-11-14
 summary: "A rock breaker shroud is an acoustic cover fitted round the body of a hydraulic breaker on an excavator. Because it works at the source, it reduces noise in every direction and moves with the machine. In a Hushtec test, a breaker measured 92.4 dB without a shroud and 77.4 dB with one. The impact at the tip still makes noise, so shrouds work best alongside good scheduling and, where needed, screening."
 hero_image_url: "/images/rock-breaker-shroud.webp"
 hero_image_alt: "Hydraulic rock breaker on an excavator fitted with an acoustic shroud"

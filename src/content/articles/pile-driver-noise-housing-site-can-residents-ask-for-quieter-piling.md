@@ -167,7 +167,7 @@ Remember the limit: none of these measures stops vibration through the ground. I
 
 ## Where does Hushtec fit in?
 
-Hushtec makes temporary noise control for piling. Its freestanding pile shroud surrounds the active pile and achieves a 15 to 21 dB reduction, taking a few hours to move between piles. A rig-mounted shroud for compatible Junttan rigs travels with the rig and gave a 7.2 dB reduction at 5 m. For perimeter screening, RapidWall is a freestanding acoustic wall up to 8 m high, using Premium panels (Rw 32 dB, αw 1.0) with no excavation or ground anchors, so it stays in place as the rig moves. **αw is a rating of how much sound a surface absorbs, from 0 (none) to 1 (all).** On-site results will be lower than lab figures.
+Hushtec makes temporary noise control for piling. Its freestanding pile shroud surrounds the active pile, taking a few hours to move between piles. A rig-mounted shroud for compatible Junttan rigs travels with the rig and typically gives about a 7 dB reduction. For perimeter screening, RapidWall is a freestanding acoustic wall up to 8 m high, using Premium panels (Rw 32 dB, αw 1.0) with no excavation or ground anchors, so it stays in place as the rig moves. **αw is a rating of how much sound a surface absorbs, from 0 (none) to 1 (all).** On-site results will be lower than lab figures.
 
 This site is supported by Hushtec, a New Zealand manufacturer of temporary acoustic barriers with a UK manufacturing site in Wakefield, West Yorkshire, where its Performance and Premium panels are made.
 

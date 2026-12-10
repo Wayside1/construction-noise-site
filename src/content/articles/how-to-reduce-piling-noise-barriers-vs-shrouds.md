@@ -7,11 +7,11 @@ meta_title: "How to Reduce Pile Driver Noise: Barriers vs Shrouds"
 meta_description: "Three ways to cut pile driver noise compared: perimeter barriers, freestanding enclosures and rig-mounted shrouds, with measured dB results."
 hero_image_url: "/images/pile-shroud-live.webp"
 hero_image_alt: "Piling rig fitted with an acoustic shroud around the hammer, working on a live site among driven concrete piles"
-summary: "Airborne noise from driven piling can be cut in three main ways: a tall barrier around the site perimeter, a freestanding acoustic enclosure around the pile being driven, or a shroud fitted around the hammer itself. Measured results show a rig-mounted shroud taking around 7 dB off at 5 metres, while a freestanding enclosure can achieve 15–21 dB, but it has to be moved from pile to pile."
+summary: "Airborne noise from driven piling can be cut in three main ways: a tall barrier around the site perimeter, a freestanding acoustic enclosure around the pile being driven, or a shroud fitted around the hammer itself. Measured results show a rig-mounted shroud taking around 7 dB off at 5 metres, while a freestanding enclosure can do more locally, but it has to be moved from pile to pile."
 key_takeaways:
   - "Driven piling is one of the loudest site activities: around 100 dB at 5 metres from an unshrouded rig in the Woodhall Spa comparison."
   - "A rig-mounted hammer shroud cut levels by about 7 dB at 5, 10 and 15 metres in field trials, and it travels with the rig."
-  - "A freestanding enclosure around the active pile gives the biggest local reduction (15–21 dB), but takes a few hours to relocate between piles."
+  - "A freestanding enclosure around the active pile usually gives the biggest local reduction, but takes a few hours to relocate between piles."
   - "A perimeter barrier stays put at the site boundary; how much it helps depends on its height, its distance from the rig and from your home."
   - "You can ask the contractor which of these they are using, and what their Section 61 consent or noise management plan commits them to."
 faqs:
@@ -20,7 +20,7 @@ faqs:
   - question: "How much does a piling shroud reduce noise?"
     answer: "A rig-mounted shroud around the hammer reduced levels by about 7 dB in field trials: 7.2 dB at 5 metres, 6.5 dB at 10 metres and 7.4 dB at 15 metres. A 10 dB reduction is generally heard as about half as loud, so 7 dB is a clearly noticeable improvement, and the shroud keeps working as the rig moves."
   - question: "What is the most effective way to reduce piling noise?"
-    answer: "Of the three common options, a freestanding enclosure around the active pile gives the largest local reduction, stated at 15–21 dB. The trade-off is time: it takes a few hours to relocate between piles. Many sites combine a rig-mounted shroud, a perimeter barrier and an enclosure for the piles nearest homes."
+    answer: "Of the three common options, a freestanding enclosure around the active pile usually gives the largest local reduction. The trade-off is time: it takes a few hours to relocate between piles. Many sites combine a rig-mounted shroud, a perimeter barrier and an enclosure for the piles nearest homes."
   - question: "Will a site boundary barrier stop piling noise?"
     answer: "It can help, but only if it's tall enough to block the line of sight between the hammer and your windows, has no gaps, and is placed close to the works or to the homes it protects. Real-world reductions are lower than a panel's lab Rw rating because sound bends over the top and around the ends."
   - question: "Can I ask a contractor what piling noise controls they are using?"
@@ -60,7 +60,7 @@ There are three, and they work in different places: at the site boundary, around
 | Option | Where it works | Measured or stated reduction | When the rig moves |
 |---|---|---|---|
 | Perimeter barrier (e.g. RapidWall) | Site boundary | Depends on height and geometry; panels rated Rw 32 dB, αw 1.0 | Stays at the boundary |
-| Freestanding shroud (local enclosure) | Around the active pile | 15–21 dB | A few hours to relocate to the next pile |
+| Freestanding shroud (local enclosure) | Around the active pile | Larger locally, varies by site | A few hours to relocate to the next pile |
 | Rig-mounted shroud | Around the hammer | 7.2 dB at 5 m (field comparison) | Travels with the rig |
 
 *Figures are from Hushtec's piling noise control data. Acoustic results vary with the rig, pile type, ground and measurement conditions.*
@@ -93,7 +93,7 @@ It depends, mainly, on geometry. A barrier works best when it's close to either 
 
 ### Option 2: a freestanding shroud around the pile
 
-A separate acoustic enclosure that surrounds the pile position being driven, open enough for the rig to work. Hushtec states a **15–21 dB** reduction for its freestanding shroud, the strongest of the three options.
+A separate acoustic enclosure that surrounds the pile position being driven, open enough for the rig to work. It is usually the strongest of the three options locally, though the reduction varies from site to site.
 
 **Commonly used for:**
 

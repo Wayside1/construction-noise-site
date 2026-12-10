@@ -5,6 +5,8 @@ order: 3
 card_text: "See-through noise screens for when people need to see in or out: sightlines for safety, light for neighbours, visibility for shops and traffic."
 meta_title: "Transparent Acoustic Barriers: When See-Through Screens Help"
 meta_description: "Transparent acoustic barriers explained: clear curtains vs rigid panels, where they make sense, their limits on absorption, and what to ask for."
+published_date: 2026-11-14
+updated_date: 2026-11-14
 summary: "A transparent acoustic barrier is a clear, heavy sheet or panel that blocks sound while letting people see through it and light pass. It's the right choice where visibility matters: sightlines for plant operators and traffic, shop fronts, neighbours' daylight, or keeping an eye on a work area. Clear materials reflect sound rather than absorb it, so they're often combined with absorbent panels."
 hero_image_url: "https://www.hushtecsolutions.com/wp-content/uploads/2025/07/vision2.5-scaled.jpg"
 hero_image_alt: "Clear acoustic barrier sheet"

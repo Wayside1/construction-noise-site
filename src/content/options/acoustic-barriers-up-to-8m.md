@@ -5,6 +5,8 @@ order: 2
 card_text: "Freestanding acoustic walls for tall plant, piling, demolition and neighbours in upper-floor flats, where a 2 m fence line can't help."
 meta_title: "Tall Acoustic Walls up to 8 m: When You Need One"
 meta_description: "When a 2 m barrier isn't enough: freestanding acoustic walls up to 8 m, how high to go, the alternatives (scaffold, containers) and what to ask for."
+published_date: 2026-11-14
+updated_date: 2026-11-20
 summary: "When the noise source is tall or the neighbours look down on the site, a 2 m fence-mounted barrier does very little. A tall acoustic wall, built freestanding, on designed scaffold or from stacked containers, can screen up to around 8 m. As a first estimate, the wall should be about 1.5 m higher than the top of the noise source, and taller again if upstairs windows overlook it."
 hero_image_url: "/images/piling-site-enclosure.webp"
 hero_image_alt: "Illustration of three piling rigs fitted with acoustic shrouds, working inside a perimeter acoustic wall on a city site"

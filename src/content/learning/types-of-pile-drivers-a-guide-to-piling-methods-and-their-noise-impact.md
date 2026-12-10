@@ -148,7 +148,7 @@ Driven piling doesn't have to run unscreened. There are three main ways to cut t
 | Option | Where it works | Reduction | When the rig moves |
 |--------|----------------|-----------|--------------------|
 | Perimeter barrier (e.g. RapidWall, up to 8 m high) | Site boundary | Depends on height and position; panels rated Rw 32 dB, αw 1.0 | Stays at the boundary |
-| Freestanding shroud around the active pile | At the pile | 15–21 dB | A few hours to relocate |
+| Freestanding shroud around the active pile | At the pile | Larger locally, varies by site | A few hours to relocate |
 | Rig-mounted shroud around the hammer | At the hammer | 7.2 dB at 5 m | Travels with the rig |
 
 Measured results for hammer shrouds (field comparison):
@@ -170,5 +170,5 @@ For the full comparison of pros, cons and what to ask the contractor, read [How 
 If you are being affected by piling noise:
 1. Try to identify the piling method being used (ask the site manager, check the planning documents, or observe the equipment)
 2. Use the table above to understand whether the noise level you are experiencing is proportionate to the method
-3. Check whether the contractor is using any mitigation — a shroud around the hammer (around 7 dB reduction), an enclosure around the active pile (15–21 dB), a perimeter acoustic barrier, or restricted operating hours are all recognised best practicable means under BS 5228
+3. Check whether the contractor is using any mitigation — a shroud around the hammer (around 7 dB reduction), an enclosure around the active pile, a perimeter acoustic barrier, or restricted operating hours are all recognised best practicable means under BS 5228
 4. If driven piling is being used next to homes without mitigation, this is a strong basis for a formal complaint to your council's Environmental Health team

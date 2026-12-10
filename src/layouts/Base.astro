@@ -14,7 +14,7 @@ interface Props {
 const { title, description, ogType = 'website', image, jsonld = [], noindex = false } = Astro.props;
 const path = Astro.props.path ?? Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/');
 const canonical = new URL(path, SITE.url).toString().replace(/\/$/, path === '/' ? '/' : '');
-const fullTitle = title.includes('Construction Noise') || title.length > 52 ? title : `${title} | ${SITE.name}`;
+const fullTitle = title.includes('Construction Noise') || `${title} | ${SITE.name}`.length > 60 ? title : `${title} | ${SITE.name}`;
 const current = path;
 const orgLd = {
   '@context': 'https://schema.org',

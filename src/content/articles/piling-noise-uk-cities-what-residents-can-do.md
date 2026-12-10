@@ -69,7 +69,7 @@ There are three main options for driven piling, and measured results show what e
 | Option | Reduction | When the rig moves |
 | --- | --- | --- |
 | Rig-mounted shroud around the hammer | About 7 dB (7.2 dB at 5 m) | Travels with the rig |
-| Freestanding enclosure around the active pile | 15–21 dB | A few hours to relocate |
+| Freestanding enclosure around the active pile | Larger locally, varies by site | A few hours to relocate |
 | Perimeter acoustic barrier (up to 8 m high) | Depends on height and position | Stays at the boundary |
 
 In a field comparison, an unshrouded rig measured 100.0 dB at 5 metres; with a full shroud fitted, 92.8 dB. At 15 metres the figures were 89.9 dB and 82.5 dB. These are indicative results from separate trials, using product data from Hushtec, which supports this site. Our full guide, [How can piling noise be reduced? Perimeter barriers vs piling shrouds compared](/articles/how-to-reduce-piling-noise-barriers-vs-shrouds), explains the trade-offs.

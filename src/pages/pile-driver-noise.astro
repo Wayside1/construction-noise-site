@@ -5,25 +5,31 @@ import Figure from '../components/Figure.astro';
 import { IMAGES, SITE } from '../data/site';
 
 const faqs = [
-  { q: 'How loud is a pile driver?', a: 'A pile driver hammering in precast concrete or steel piles typically produces 95–105 dB at 10 m without mitigation, about 20 dB more than rotary bored or CFA piling. In a field comparison, an unshrouded driven rig measured 100.0 dB at 5 m and 89.9 dB at 15 m. Levels at a home depend on distance, the rig, the hammer and anything screening the noise.' },
+  { q: 'How loud is a pile driver?', a: 'A pile driver hammering in precast concrete or steel piles typically produces 95–105 dB at 10 m without mitigation, about 20 dB more than rotary bored or CFA piling. Levels at a home depend on distance, the rig, the hammer and anything screening the noise.' },
   { q: 'What is the most effective way to reduce piling noise?', a: 'Choose a quieter method where it is practicable, such as rotary bored or CFA instead of driven piles. Where driven piling is needed, treat the hammer at source with a shroud, use a freestanding enclosure for the piles nearest homes, and add a perimeter wall tall enough to hide the hammer where neighbours are close. Most sites combine two or three of these.' },
   { q: 'Do I need Section 61 consent for piling?', a: 'It is not compulsory, but it is strongly advisable where piling is likely to disturb neighbours. Section 61 of the Control of Pollution Act 1974 lets you agree methods, hours and noise controls with the council before work starts, and the council must decide within 28 days. Working within the consent is a defence against a Section 60 notice.' },
   { q: 'Will a fence-line acoustic barrier stop piling noise?', a: 'Rarely on its own. The hammer sits high on the leader, well above a 2 m fence line, so a standard barrier usually hides the rig\'s tracks but not the noise. Wrapping ordinary barrier panels round the rig does little either. Piling needs a shroud made for the hammer, an enclosure round the active pile, or a wall tall enough to hide the hammer.' },
   { q: 'What hours can piling take place?', a: 'Hours are set locally by the council, often through a Section 60 notice, a Section 61 consent or planning conditions. Typical guidance for noisy work is 8am to 6pm on weekdays and 8am to 1pm on Saturdays, with no noisy work on Sundays or bank holidays. Check the conditions for your specific site.' },
 ];
 
+const PUBLISHED = '2026-11-20';
+const UPDATED = '2026-12-10';
 const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'Pile driver noise: levels, rules and what actually reduces it', datePublished: PUBLISHED, dateModified: UPDATED,
+    author: { '@type': 'Person', name: 'Caleb Shaw', jobTitle: 'Sales Manager', url: `${SITE.url}/about#author`, worksFor: { '@type': 'Organization', name: 'Hushtec Ltd', url: SITE.hushtecUrl } },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }, mainEntityOfPage: SITE.url + '/pile-driver-noise' },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
     { '@type': 'ListItem', position: 2, name: 'Pile driver noise', item: SITE.url + '/pile-driver-noise' } ] },
 ];
 ---
-<Base title="Pile Driver Noise: Levels, Rules & What Reduces It" description="Pile driver noise explained for contractors and neighbours: typical dB levels by piling method, Section 61 and BS 5228, and measured results for shrouds, enclosures and tall walls." path="/pile-driver-noise" image={IMAGES.pileShroudLive.src} jsonld={jsonld}>
+<Base title="Pile Driver Noise: Levels, Rules & What Reduces It" description="Pile driver noise explained: typical dB levels by piling method, Section 61 and BS 5228, and what shrouds, enclosures and tall walls really achieve." path="/pile-driver-noise" image={IMAGES.pileShroudLive.src} jsonld={jsonld}>
   <PageHead eyebrow="Pile driver noise hub" title="Pile driver noise: levels, rules and what actually reduces it" lede="Everything about pile driver and piling noise in one place for piling operators and contractors in one place: how loud each method is, the rules you work within, and measured results for the measures that work." crumbs={[{ label: 'Home', href: '/' }]} />
 
   <div class="wrap block">
-    <div class="answer"><strong>In brief</strong>A pile driver typically produces 95–105 dB at 10 m, about 20 dB more than rotary bored or CFA piling. Because the hammer sits high on the leader, a 2 m fence-line barrier rarely helps. What works is treating the noise at source with a hammer shroud (about 7 dB), enclosing the piles nearest homes (15–21 dB), and a tall perimeter wall where neighbours are close. Agree it all with the council in advance through Section 61.</div>
+    <div class="byline" style="margin-bottom:14px"><span>By <a href="/about#author">Caleb Shaw, Hushtec Ltd</a></span> <span>Updated <time datetime="2026-12-10">10 December 2026</time></span></div>
+    <div class="answer"><strong>In brief</strong>A pile driver typically produces 95–105 dB at 10 m, about 20 dB more than rotary bored or CFA piling. Because the hammer sits high on the leader, a 2 m fence-line barrier rarely helps. What works is treating the noise at source with a hammer shroud (about 7 dB), enclosing the piles nearest homes, and a tall perimeter wall where neighbours are close. Agree it all with the council in advance through Section 61.</div>
 
     <h2>How loud is each piling method?</h2>
     <div class="table-scroll">
@@ -45,13 +51,13 @@ const jsonld = [
       <a class="card" href="/options/pile-driver-shrouds">
         <span class="tag">At the hammer</span>
         <h3 style="margin-top:10px">Pile driver shroud</h3>
-        <p>About 7 dB (100.0 → 92.8 dB at 5 m in field trials). Travels with the rig, so there's nothing to relocate.</p>
+        <p>About 7 dB in field use. Travels with the rig, so there's nothing to relocate.</p>
         <span class="more">Pile driver shrouds →</span>
       </a>
       <a class="card" href="/articles/how-to-reduce-piling-noise-barriers-vs-shrouds">
         <span class="tag">Around the pile</span>
         <h3 style="margin-top:10px">Freestanding enclosure</h3>
-        <p>15–21 dB, the largest local reduction. Takes a few hours to move between piles, so it's usually kept for the piles nearest homes.</p>
+        <p>Usually the largest local reduction, though it varies by site. Takes a few hours to move between piles, so it's usually kept for the piles nearest homes.</p>
         <span class="more">Barriers vs shrouds compared →</span>
       </a>
       <a class="card" href="/options/acoustic-barriers-up-to-8m">
