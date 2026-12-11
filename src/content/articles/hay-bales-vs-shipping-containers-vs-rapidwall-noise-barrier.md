@@ -1,8 +1,8 @@
 ---
 title: "Hay bales vs shipping containers vs RapidWall: which makes the best temporary noise wall?"
 category: product-focus
-status: draft
-published_date: 2026-11-14
+status: published
+published_date: 2026-12-11
 author: "Caleb Shaw, Hushtec Ltd"
 meta_title: "Hay bales vs containers vs RapidWall: best noise wall?"
 meta_description: "Straw bales, stacked shipping containers or a freestanding acoustic wall: how each performs as a temporary noise barrier, and where each one fits."
@@ -31,7 +31,7 @@ sources:
   - { title: "ELA Container: A noise control system (52 containers, Netherlands)", url: "https://www.ela-container.com/references/ela-soundproof-wall" }
   - { title: "Environmental Noise Control: DIY noise mitigation", url: "https://environmental-noise-control.ca/?p=2620" }
   - { title: "Hushtec RapidWall Systems", url: "https://www.hushtecsolutions.com/products/hushtec-rapidwall-systems/" }
-tags: ["hay bale noise barrier", "straw bale noise barrier", "shipping container noise wall", "container sound wall", "RapidWall", "temporary acoustic wall", "4m acoustic wall", "noise barrier comparison"]
+tags: ["hay bale noise barrier", "straw bale noise barrier", "shipping container noise wall", "container sound wall", "RapidWall", "temporary acoustic wall", "4m acoustic wall", "noise barrier comparison", "tall-wall-queue-5"]
 ---
 
 When a site needs a tall noise wall in a hurry, three answers come up again and again. A local farmer suggests straw bales. The plant hire desk suggests stacking shipping containers. And a barrier supplier suggests a purpose-built acoustic wall.
@@ -100,7 +100,7 @@ Containers have screened some big projects. During the demolition of Tottenham H
 
 **How it works.** A freestanding acoustic wall is a steel frame held down by ballast, with acoustic panels hung on it. Hushtec's version, RapidWall, needs no ground anchors, footings or excavation. Standard heights are 2 m, 4 m, 6 m and 8 m, with other heights on request. It is wind certified to 31 m/s, its panels have a sound insulation rating of 32 dB, and it can be laid out as a U-shape, L-shape, perimeter or corridor.
 
-The photo above shows what that means in practice: ballast blocks placed on bare ground, a galvanised frame, two tiers of panels hung from a scissor lift, and an angled return to stop sound escaping round the end. It stands among mature trees without any digging near their roots.
+The photo above shows what that means in practice: ballast blocks placed on bare ground, a galvanised frame, two tiers of panels, and an angled return to stop sound escaping round the end. It stands among mature trees without any digging near their roots.
 
 **Strengths:**
 
